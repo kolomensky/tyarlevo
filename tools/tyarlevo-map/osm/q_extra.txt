@@ -1,0 +1,14 @@
+[out:json][timeout:120];
+area(id:3600359178)->.a;
+(
+  way["barrier"](area.a);
+  node["barrier"~"gate|lift_gate|sliding_gate|swing_gate"](area.a);
+  node["highway"~"street_lamp|crossing|bus_stop"](area.a);
+  node["natural"="tree"](area.a);
+  way["natural"="tree_row"](area.a);
+  node["power"~"pole|tower"](area.a);
+  way["power"~"line|minor_line"](area.a);
+  node["amenity"~"bench|drinking_water"](area.a);
+  node["man_made"="water_well"](area.a);
+);
+out geom tags;

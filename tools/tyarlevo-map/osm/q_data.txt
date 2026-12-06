@@ -1,0 +1,16 @@
+[out:json][timeout:120];
+area(id:3600359178)->.a;
+(
+  relation(359178);
+  way["building"](area.a);
+  relation["building"](area.a);
+  way["highway"](area.a);
+  way["railway"](area.a);
+  way["waterway"](area.a);
+  way["natural"~"water|wood"](area.a);
+  relation["natural"~"water|wood"](area.a);
+  way["landuse"](area.a);
+  way["leisure"](area.a);
+  way["amenity"](area.a);
+);
+out geom tags;
